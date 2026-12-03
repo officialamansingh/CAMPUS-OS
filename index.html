@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CAMPUS OS - Your Digital College Life</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">C</div>
+
+            <div>
+                <h2>CampusOS</h2>
+                <span>Student Life Hub</span>
+            </div>
+        </div>c
+
+
+        <nav class="navigation">
+
+            <button class="nav-item active" data-section="dashboard">
+                <span>🏠</span>
+                Dashboard
+            </button>
+
+            <button class="nav-item" data-section="attendance">
+                <span>📊</span>
+                Attendance
+            </button>
+
+            <button class="nav-item" data-section="study">
+                <span>📚</span>
+                Study Tracker
+            </button>
+
+            <button class="nav-item" data-section="expenses">
+                <span>💰</span>
+                Expenses
+            </button>
+
+            <button class="nav-item" data-section="tasks">
+                <span>✅</span>
+                Tasks
+            </button>
+
+            <button class="nav-item" data-section="timetable">
+                <span>🗓️</span>
+                Timetable
+            </button>
+
+            <button class="nav-item" data-section="goals">
+                <span>🎯</span>
+                Goals
+            </button>
+
+            <button class="nav-item" data-section="analytics">
+                <span>📈</span>
+                Analytics
+            </button>
+
+            <button class="nav-item" data-section="simulator">
+                <span>🔮</span>
+                What-If Simulator
+            </button>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <button class="nav-item" id="themeToggle">
+                <span>🌙</span>
+                Dark Mode
+            </button>
+
+            <button class="nav-item" data-section="about">
+                <span>ℹ️</span>
+                About CampusOS
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div class="mobile-menu">
+                ☰
+            </div>
+
+            <div class="page-heading">
+
+                <p class="welcome-small">
+                    Welcome back 👋
+                </p>
+
+                <h1 id="pageTitle">
+                    Student Dashboard
+                </h1>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <div class="date-display">
+                    <span>📅</span>
+                    <span id="currentDate">Today</span>
+                </div>
+
+                <div class="profile">
+
+                    <div class="profile-avatar">
+                        AS
+                    </div>
+
+                    <div class="profile-info">
+                        <strong>Student</strong>
+                        <span>CSE Department</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <section class="content-section active-section" id="dashboard">
+
+            <div class="hero-section">
+
+                <div class="hero-text">
+
+                    <span class="hero-label">
+                        YOUR DIGITAL COLLEGE LIFE
+                    </span>
+
+                    <h2>
+                        Manage your college life
+                        <span>smarter.</span>
+                    </h2>
+
+                    <p>
+                        Track attendance, studies, expenses, tasks and
+                        goals — all from one place.
+                    </p>
+
+                </div>
+
+
+                <div class="hero-score">
+
+                    <div class="score-circle">
+
+                        <div>
+                            <strong id="lifeScore">78</strong>
+                            <span>/100</span>
+                        </div>
+
+                    </div>
+
+                    <p>College Life Score</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= QUICK STATS ================= -->
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Today's Overview</h2>
+                    <p>Your important numbers at a glance.</p>
+                </div>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon attendance-icon">
+                        📊
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span>Attendance</span>
+
+                        <strong id="attendanceStat">
+                            87.69%
+                        </strong>
+
+                        <small class="positive">
+                            Good standing
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon study-icon">
+                        📚
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span>Study Today</span>
+
+                        <strong id="studyStat">
+                            3.5h
+                        </strong>
+
+                        <small>
+                            Goal: 5h
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon expense-icon">
+                        💰
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span>Today's Expense</span>
+
+                        <strong id="expenseStat">
+                            ₹320
+                        </strong>
+
+                        <small>
+                            Budget: ₹500
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon task-icon">
+                        ✅
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span>Tasks Completed</span>
+
+                        <strong id="taskStat">
+                            4/6
+                        </strong>
+
+                        <small>
+                            2 remaining
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= DASHBOARD GRID ================= -->
+
+            <div class="dashboard-grid">
+
+
+                <!-- ATTENDANCE -->
+
+                <div class="dashboard-card attendance-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>Attendance Overview</h3>
+                            <p>Keep your attendance on track.</p>
+                        </div>
+
+                        <button class="view-btn" data-section="attendance">
+                            View
+                        </button>
+
+                    </div>
+
+
+                    <div class="attendance-content">
+
+                        <div class="attendance-circle">
+
+                            <div>
+                                <strong>87.69%</strong>
+                                <span>Attendance</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="attendance-details">
+
+                            <div>
+                                <span>Classes Attended</span>
+                                <strong>470</strong>
+                            </div>
+
+                            <div>
+                                <span>Total Classes</span>
+                                <strong>536</strong>
+                            </div>
+
+                            <div>
+                                <span>Safe Limit</span>
+                                <strong>75%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TODAY'S TASKS -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>Today's Tasks</h3>
+                            <p>Stay productive today.</p>
+                        </div>
+
+                        <button class="view-btn" data-section="tasks">
+                            View All
+                        </button>
+
+                    </div>
+
+
+                    <div class="task-list">
+
+                        <div class="task-item completed">
+
+                            <div class="task-check">
+                                ✓
+                            </div>
+
+                            <div>
+                                <strong>Complete DSA assignment</strong>
+                                <span>Academic</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="task-item completed">
+
+                            <div class="task-check">
+                                ✓
+                            </div>
+
+                            <div>
+                                <strong>Practice JavaScript</strong>
+                                <span>Development</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="task-item">
+
+                            <div class="task-check">
+                            </div>
+
+                            <div>
+                                <strong>Revise Python</strong>
+                                <span>Academic</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="task-item">
+
+                            <div class="task-check">
+                            </div>
+
+                            <div>
+                                <strong>Prepare tomorrow's timetable</strong>
+                                <span>Planning</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= BOTTOM GRID ================= -->
+
+            <div class="dashboard-grid bottom-grid">
+
+
+                <!-- STUDY PROGRESS -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>Study Progress</h3>
+                            <p>Your weekly study target.</p>
+                        </div>
+
+                        <button class="view-btn" data-section="study">
+                            Details
+                        </button>
+
+                    </div>
+
+
+                    <div class="progress-container">
+
+                        <div class="progress-info">
+
+                            <span>This Week</span>
+
+                            <strong>
+                                18 / 30 hours
+                            </strong>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div
+                                class="progress-fill"
+                                style="width:60%">
+                            </div>
+
+                        </div>
+
+                        <small>
+                            12 hours remaining
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DAILY GOAL -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+                            <h3>Today's Goal</h3>
+                            <p>One step closer.</p>
+                        </div>
+
+                        <span class="goal-icon">
+                            🎯
+                        </span>
+
+                    </div>
+
+
+                    <div class="goal-content">
+
+                        <h3>
+                            Complete 5 hours of focused study
+                        </h3>
+
+                        <div class="goal-progress">
+
+                            <div
+                                class="progress-fill"
+                                style="width:70%">
+                            </div>
+
+                        </div>
+
+                        <p>
+                            <strong>3.5 hours</strong>
+                            completed today
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= ATTENDANCE ================= -->
+
+        <section class="content-section" id="attendance">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Attendance Tracker</h2>
+                    <p>Calculate and manage your attendance.</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+
+                <div class="feature-card">
+
+                    <h3>Attendance Calculator</h3>
+
+                    <label>
+                        Classes Attended
+                    </label>
+
+                    <input
+                        type="number"
+                        id="attendedInput"
+                        placeholder="Enter attended classes"
+                    >
+
+                    <label>
+                        Total Classes
+                    </label>
+
+                    <input
+                        type="number"
+                        id="totalInput"
+                        placeholder="Enter total classes"
+                    >
+
+                    <button
+                        class="primary-btn"
+                        id="calculateAttendance">
+                        Calculate Attendance
+                    </button>
+
+                    <div
+                        class="result-box"
+                        id="attendanceResult">
+                        Enter your class details.
+                    </div>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <h3>Attendance Goal</h3>
+
+                    <label>
+                        Target Attendance %
+                    </label>
+
+                    <input
+                        type="number"
+                        id="targetAttendance"
+                        placeholder="Example: 75"
+                    >
+
+                    <button
+                        class="primary-btn"
+                        id="calculateClasses">
+                        Calculate Required Classes
+                    </button>
+
+                    <div
+                        class="result-box"
+                        id="requiredClassesResult">
+                        Find out how many classes you need.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= STUDY ================= -->
+
+        <section class="content-section" id="study">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Study Tracker</h2>
+                    <p>Track your daily and weekly study progress.</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+
+                <div class="feature-card">
+
+                    <h3>Add Study Session</h3>
+
+                    <label>
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="studySubject"
+                        placeholder="Example: DSA"
+                    >
+
+                    <label>
+                        Study Hours
+                    </label>
+
+                    <input
+                        type="number"
+                        id="studyHours"
+                        placeholder="Example: 2"
+                        step="0.5"
+                    >
+
+                    <button
+                        class="primary-btn"
+                        id="addStudy">
+                        Add Session
+                    </button>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <h3>Study Summary</h3>
+
+                    <div class="large-number">
+                        <span id="totalStudyHours">
+                            0
+                        </span>
+                        <small>hours</small>
+                    </div>
+
+                    <p>
+                        Total study time recorded.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+                    <h3>Study Sessions</h3>
+                </div>
+
+                <div id="studyList">
+                    <p class="empty-message">
+                        No study sessions added yet.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= EXPENSES ================= -->
+
+        <section class="content-section" id="expenses">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Expense Tracker</h2>
+                    <p>Know where your money goes.</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+
+                <div class="feature-card">
+
+                    <h3>Add Expense</h3>
+
+                    <label>
+                        Expense Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="expenseName"
+                        placeholder="Example: Lunch"
+                    >
+
+                    <label>
+                        Amount
+                    </label>
+
+                    <input
+                        type="number"
+                        id="expenseAmount"
+                        placeholder="₹ Amount"
+                    >
+
+                    <button
+                        class="primary-btn"
+                        id="addExpense">
+                        Add Expense
+                    </button>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <h3>Total Expenses</h3>
+
+                    <div class="large-number">
+                        ₹<span id="totalExpenses">
+                            0
+                        </span>
+                    </div>
+
+                    <p>
+                        Total recorded expenses.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+                    <h3>Expense History</h3>
+                </div>
+
+                <div id="expenseList">
+
+                    <p class="empty-message">
+                        No expenses added yet.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- ================= TASK MANAGER ================= -->
+
+<section class="content-section" id="tasks">
+
+    <div class="section-header">
+        <div>
+            <h2>Task Manager</h2>
+            <p>Organize your college work.</p>
+        </div>
+    </div>
+
+    <!-- Task Summary -->
+
+    <div class="task-summary">
+
+        <div class="task-stat-card">
+            <span>Total Tasks</span>
+            <strong id="totalTaskCount">0</strong>
+        </div>
+
+        <div class="task-stat-card">
+            <span>Pending</span>
+            <strong id="pendingTaskCount">0</strong>
+        </div>
+
+        <div class="task-stat-card">
+            <span>Completed</span>
+            <strong id="completedTaskCount">0</strong>
+        </div>
+
+    </div>
+
+
+    <!-- Add Task -->
+
+    <div class="dashboard-card task-add-card">
+
+        <div class="card-header">
+            <div>
+                <h3>Add New Task</h3>
+                <p>Create a task and track your progress.</p>
+            </div>
+        </div>
+
+        <div class="task-input-row">
+
+            <input
+                type="text"
+                id="taskName"
+                placeholder="Enter your task"
+            >
+
+            <button
+                class="primary-btn"
+                id="addTask">
+                + Add Task
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Progress -->
+
+    <div class="dashboard-card task-progress-card">
+
+        <div class="task-progress-top">
+            <div>
+                <h3>Task Progress</h3>
+                <p id="taskProgressText">
+                    0% completed
+                </p>
+            </div>
+
+            <strong id="taskProgressPercent">0%</strong>
+        </div>
+
+        <div class="task-progress-bar">
+            <div id="taskProgressFill"></div>
+        </div>
+
+    </div>
+
+
+    <!-- Filters -->
+
+    <div class="task-filter-row">
+
+        <button
+            class="task-filter active"
+            data-filter="all">
+            All
+        </button>
+
+        <button
+            class="task-filter"
+            data-filter="pending">
+            Pending
+        </button>
+
+        <button
+            class="task-filter"
+            data-filter="completed">
+            Completed
+        </button>
+
+    </div>
+
+
+    <!-- Task List -->
+
+    <div class="dashboard-card">
+
+        <div class="card-header">
+            <h3>Your Tasks</h3>
+        </div>
+
+        <div id="taskList">
+
+            <p class="empty-message">
+                No tasks added yet.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= TIMETABLE ================= -->
+
+<section class="content-section" id="timetable">
+
+    <div class="section-header">
+        <div>
+            <h2>Weekly Timetable</h2>
+            <p>Create and manage your weekly class schedule.</p>
+        </div>
+    </div>
+
+    <div class="timetable-controls">
+
+        <select id="timetableDay">
+            <option value="Monday">Monday</option>
+            <option value="Tuesday">Tuesday</option>
+            <option value="Wednesday">Wednesday</option>
+            <option value="Thursday">Thursday</option>
+            <option value="Friday">Friday</option>
+            <option value="Saturday">Saturday</option>
+        </select>
+
+        <select id="timetableTime">
+            <option value="9:00 AM">9:00 AM</option>
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="11:00 AM">11:00 AM</option>
+            <option value="12:00 PM">12:00 PM</option>
+            <option value="1:00 PM">1:00 PM</option>
+            <option value="2:00 PM">2:00 PM</option>
+            <option value="3:00 PM">3:00 PM</option>
+            <option value="4:00 PM">4:00 PM</option>
+        </select>
+
+        <select id="timetableSubject">
+            <option value="">Select Subject</option>
+            <option>DSA</option>
+            <option>Python</option>
+            <option>Java</option>
+            <option>COA</option>
+            <option>DSTL</option>
+            <option>Energy Science</option>
+            <option>UHV</option>
+            <option>Web Development</option>
+            <option>DBMS</option>
+        </select>
+
+        <button class="primary-btn" id="addTimetableClass">
+            + Add Class
+        </button>
+
+    </div>
+
+    <div class="timetable" id="timetableGrid">
+    </div>
+
+</section>
+
+        <!-- ================= GOALS ================= -->
+
+        <section class="content-section" id="goals">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Goals</h2>
+                    <p>Set targets and keep moving forward.</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <h3>Create a Goal</h3>
+
+                <input
+                    type="text"
+                    id="goalInput"
+                    placeholder="Example: Complete JavaScript course"
+                >
+
+                <button
+                    class="primary-btn"
+                    id="addGoal">
+                    Add Goal
+                </button>
+
+            </div>
+
+
+            <div
+                class="goal-list"
+                id="goalList">
+
+                <p class="empty-message">
+                    No goals added yet.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= ANALYTICS ================= -->
+
+        <section class="content-section" id="analytics">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Analytics</h2>
+                    <p>Understand your college-life performance.</p>
+                </div>
+
+            </div>
+
+
+            <div class="analytics-grid">
+
+                <div class="analytics-card">
+                    <span>Academic</span>
+                    <strong>82%</strong>
+
+                    <div class="progress-bar">
+                        <div
+                            class="progress-fill"
+                            style="width:82%">
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="analytics-card">
+                    <span>Productivity</span>
+                    <strong>76%</strong>
+
+                    <div class="progress-bar">
+                        <div
+                            class="progress-fill"
+                            style="width:76%">
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="analytics-card">
+                    <span>Health & Routine</span>
+                    <strong>68%</strong>
+
+                    <div class="progress-bar">
+                        <div
+                            class="progress-fill"
+                            style="width:68%">
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="analytics-card">
+                    <span>Money Management</span>
+                    <strong>75%</strong>
+
+                    <div class="progress-bar">
+                        <div
+                            class="progress-fill"
+                            style="width:75%">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SIMULATOR ================= -->
+
+        <section class="content-section" id="simulator">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>What-If Simulator</h2>
+                    <p>
+                        See how your future attendance could change.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <h3>Attendance Prediction</h3>
+
+                <label>
+                    Current Attended Classes
+                </label>
+
+                <input
+                    type="number"
+                    id="simAttended"
+                    placeholder="Example: 470"
+                >
+
+                <label>
+                    Current Total Classes
+                </label>
+
+                <input
+                    type="number"
+                    id="simTotal"
+                    placeholder="Example: 536"
+                >
+
+                <label>
+                    Upcoming Classes You Will Attend
+                </label>
+
+                <input
+                    type="number"
+                    id="simUpcoming"
+                    placeholder="Example: 20"
+                >
+
+                <button
+                    class="primary-btn"
+                    id="runSimulator">
+                    Simulate Future Attendance
+                </button>
+
+
+                <div
+                    class="result-box"
+                    id="simulationResult">
+
+                    Enter your numbers to see the prediction.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="content-section" id="about">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>About CampusOS</h2>
+                    <p>Your digital college-life companion.</p>
+                </div>
+
+            </div>
+
+
+            <div class="about-card">
+
+                <div class="about-logo">
+                    C
+                </div>
+
+                <h2>
+                    CampusOS
+                </h2>
+
+                <p>
+                    CampusOS is a student-focused web application
+                    designed to bring important parts of college life
+                    into one simple dashboard.
+                </p>
+
+                <div class="technology-list">
+
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Local Storage</span>
+
+                </div>
+
+                <p class="project-note">
+    Developed by <strong>Aman Singh, Abhishek Verma, Rachit Shreshth, Gulam Hussain</strong>
+    as a college web development project.
+</p>
+
+<p class="copyright">
+    © 2026 Aman Singh. All Rights Reserved.
+</p>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
